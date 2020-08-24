@@ -1,7 +1,3 @@
-### Typesetter CMS ###
-
-**About Typesetter CMS hooks**
-
 Addon hooks are defined in the Addon.ini file of a plugin or theme and registered during its installation. During addon development, to add or remove hooks, the addon must be updated (or uninstalled / reinstalled) via Typesetter's admin menu.
 
 **Filters**: Filter hooks are designed to manipulate certain values that are used in the execution of Typesetter. Depending on the hook, the output, the response to a certain request or the behavior of the system can be changed. Usually one or more parameters are passed to the hook function / method as an array or as an array of arrays. The called filter method will normally return the first passed parameter &ndash; in a modified form.
