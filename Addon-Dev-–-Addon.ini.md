@@ -1,14 +1,15 @@
 ## The mandatory Addon.ini ##
 
-Addon.ini contains a few but essential information Typesetter needs to know. 
+Addon.ini contains a few but essential information that Typesetter needs to know. Create it in your plugin directory.
 
-##### ADDON.INI PART 1 #####
+##### Content of Addon.ini, Part 1 #####
 ```ini
 Addon_Name = 'My First Plugin'
 ;Addon_Unique_ID = 999
 Addon_Version = 1.0
 min_gpeasy_version = 5.1
 About = 'My first Typesetter Plugin.'
+  
 ```
   
 ### Addon_Name ###
@@ -31,4 +32,4 @@ This will tell Typesetter if the plugin is compatible with earlier CMS versions.
 
 Describe the purpose of the plugin and everything you want potential users to know before installing it. The About text will be shown prior to installation and later on the dashboard. You may use HTML markup, e.g. to emphasize important parts.
 
-_To be continued…_
+Continue reading here [Addon Dev – Plugin Pages](https://github.com/Typesetter/Typesetter/wiki/Addon-Dev-%E2%80%93-Plugin-Pages)
