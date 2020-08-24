@@ -31,7 +31,7 @@ Example: `gpOutput::GetPoweredByLink(true);`
 
 
 ### GetGadget() ###
-Outputs a Gadget.  
+Outputs a [Gadget](https://github.com/Typesetter/Typesetter/wiki/Content-Elements-%E2%80%93-Gadgets).  
 Example: `gpOutput::GetGadget('Search');`
 
 
