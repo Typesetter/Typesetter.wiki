@@ -11,6 +11,7 @@ A 'Special_Link' section in Addon.ini will tell Typesetter that the plugin gener
 [Special_Link:MyFirstPlugin_Special_Page]
 label = 'My First Plugin - Special Page'
 script = Special.php
+  
 ```
 
 #### Ini Sections ####
