@@ -82,7 +82,7 @@ echo '<p>This is the configuration page of my first Typesetter plugin. </p>';
   
 ```
   
-‌### Ready to install ###
+**Ready to install**
 
 At this point you may already install your plugin via Typesetter's Admin Toolbox -> Plugins -> Manage -> Available. Of course this plugin yet doesn't do much and the Admin Page won't actually have configuration options but, hey, we have already covered the very basics steps.
   
