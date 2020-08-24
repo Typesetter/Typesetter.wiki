@@ -3,76 +3,76 @@
 Usually called from template.php
 
 ### GetAdminLink() ###
-Outputs Powered By Link, Login/Logout link, Powered By Link and the messages container.
-Optional parameter: `boolean`, `false` will suppress the output of messages. Use `echo GetMessages();` elsewhere in such cases! Defaults to `true`. 
+Outputs Powered By Link, Login/Logout link, Powered By Link and the messages container.  
+Optional parameter: `boolean`, `false` will suppress the output of messages. Use `echo GetMessages();` elsewhere in such cases! Defaults to `true`.   
 Example: `gpOutput::GetAdminLink();`
 
 
 ### GetSitemapLink() ###
-Outputs the link to the Site Map page.
+Outputs the link to the Site Map page.  
 Example: `gpOutput::GetSitemapLink();`
 
 
 ### GetLoginLink() ###
-Outputs only the login/logout link.
-Optional parameter: `boolean`, `true` will overrule the configuration setting 'Show Login Link'. Defaults to `false`.
+Outputs only the login/logout link.  
+Optional parameter: `boolean`, `true` will overrule the configuration setting 'Show Login Link'. Defaults to `false`.  
 Example: `gpOutput::GetLoginLink();`
 
 
 ### GetPoweredByLink() ###
-Outputs only the 'Powered By' link on the home page.
-Optional parameter: `boolean`, `true` will output the links on all pages, not only the home page. Defaults to `false`.
+Outputs only the 'Powered By' link on the home page.  
+Optional parameter: `boolean`, `true` will output the links on all pages, not only the home page. Defaults to `false`.  
 Example: `gpOutput::GetPoweredByLink(true);`
 
 
 ### GetGadget() ###
-Outputs a Gadget.
+Outputs a Gadget.  
 Example: `gpOutput::GetGadget('Search');`
 
 
 ### Get() ###
 A common, multi-purpose output function
 
-Example: `gpOutput::Get();`
+Example: `gpOutput::Get();`  
 This will output an 'empty' area. Use Layout Editor to insert arbitrary areas such as Extra Content, Menus or Gadgets here.
 
 #### Menus ####
 
-Example: `gpOutput::Get('Menu');`
+Example: `gpOutput::Get('Menu');`  
 Outputs the main menu but only its 1st level.
 
-Example: `gpOutput::Get('TopTwoMenu');`
+Example: `gpOutput::Get('TopTwoMenu');`  
 Outputs a 2-level main menu.
 
-Example: `gpOutput::Get('FullMenu');`
+Example: `gpOutput::Get('FullMenu');`  
 Outputs a main menu with all existing sublevels.
 
-Example: `gpOutput::Get('ExpandMenu');`
+Example: `gpOutput::Get('ExpandMenu');`  
 Description pending.
 
-Example: `gpOutput::Get('ExpandLastMenu');`
+Example: `gpOutput::Get('ExpandLastMenu');`  
 Description pending.
 
-Example: `gpOutput::Get('SubMenu');`
+Example: `gpOutput::Get('SubMenu');`  
 Description pending.
 
-Example: `gpOutput::Get('BottomTwoMenu');`
+Example: `gpOutput::Get('BottomTwoMenu');`  
 Description pending.
 
-Example: `gpOutput::Get('MiddleSubMenu');`
+Example: `gpOutput::Get('MiddleSubMenu');`  
 Description pending.
 
-Example: `gpOutput::Get('BottomSubMenu');`
+Example: `gpOutput::Get('BottomSubMenu');`  
 Description pending.
 
-Example: `gpOutput::Get('Breadcrumbs');`
+Example: `gpOutput::Get('Breadcrumbs');`  
 Description pending.
 
-Example: `gpOutput::Get('CustomMenu', 1, 4, 1, 1, 'm1');`
+Example: `gpOutput::Get('CustomMenu', 1, 4, 1, 1, 'm1');`  
 Description pending.
 
 #### Extra Content ####
-Example: `gpOutput::Get('Extra', 'Side_Menu');`
+Example: `gpOutput::Get('Extra', 'Side_Menu');`  
 Outputs the 'Side Menu' extra content.
 
 …
