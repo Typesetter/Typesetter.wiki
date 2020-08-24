@@ -6,6 +6,7 @@ Usually called from template.php
 Outputs CMS generated content for the page's &lt;head&gt; section, such as &lt;meta&gt; and &lt;link&gt; elements.
 gpOutput::GetHead();
 
+
 ### GetAdminLink() ###
 Outputs Powered By Link, Login/Logout link, Powered By Link and the messages container.  
 Optional parameter: `boolean`, `false` will suppress the output of messages. Use `echo GetMessages();` elsewhere in such cases! Defaults to `true`.   
