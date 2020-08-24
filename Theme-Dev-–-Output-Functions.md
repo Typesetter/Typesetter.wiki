@@ -2,18 +2,38 @@
 
 Can be called from template.php
 
-### GetAdminLink($messages=true) ###
-Outputs the sitemap link, admin login/logout link, powered by link and messages
-			Example: `gpOutput::GetAdminLink();`
+### GetAdminLink() ###
+Outputs Powered By Link, Login/Logout link, Powered By Link and the messages container.
+Optional parameter: `boolean`, `false` will suppress the output of messages. Use `echo GetMessages();` elsewhere in such cases! Defaults to `true`. 
+Example: `gpOutput::GetAdminLink();`
+
 
 ### GetSitemapLink() ###
-Outputs only the sitemap link
+Outputs the link to the Site Map page.
 Example: `gpOutput::GetSitemapLink();`
 
-### GetLoginLink($force_show=false) ###
-Outputs only the login/logout link. force_show=true allows to ignore site settings
-			Example: `gpOutput::GetLoginLink();`
 
-### GetPoweredByLink($always_show=false) ###
-Outputs only the powered_by link
-			Example: `gpOutput::GetPoweredByLink(true);`
+### GetLoginLink() ###
+Outputs only the login/logout link.
+Optional parameter: `boolean`, `true` will overrule the configuration setting 'Show Login Link'. Defaults to `false`.
+Example: `gpOutput::GetLoginLink();`
+
+
+### GetPoweredByLink() ###
+Outputs only the 'Powered By' link on the home page.
+Optional parameter: `boolean`, `true` will output the links on all pages, not only the home page. Defaults to `false`.
+Example: `gpOutput::GetPoweredByLink(true);`
+
+
+### GetGadget() ###
+Outputs a Gadget.
+Example: `gpOutput::GetGadget('Search');`
+
+
+### Get() ###
+Common output function...
+
+Example: `gpOutput::Get('Menu');`
+
+…
+
