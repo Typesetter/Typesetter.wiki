@@ -1,3 +1,3 @@
-# Welcome to the Typesetter Wiki!
+# Welcome to the Typesetter Wiki! #
 
-Just started, not much content yet.
+This is just a start and there isn't too much content yet.
