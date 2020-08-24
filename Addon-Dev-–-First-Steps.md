@@ -32,7 +32,7 @@ The name of your plugin, as it will appear in the admin user interface. If you a
 
 ### Addon_Unique_ID ###
 
-This numerical value will only be used once you publish your plugin on typesettercms.com. You will get an ID assigned in the course of the publishing process. Just keep this line commented with a leading `;` or `#` as long as you haven't done so.
+This numerical value will only be used once you publish your plugin on typesettercms.com. You will receive an ID during the publishing process. Just keep this line commented-out with a leading `;` or `#` as long as you have no ID.
 
 ### Addon_Version ###
 
@@ -46,4 +46,4 @@ This will tell Typesetter if the plugin is compatible with earlier CMS versions.
 
 Describe the purpose of the plugin and everything you want potential users to know before installing it. The About text will be shown prior to installation and later on the dashboard. You may use HTML markup, e.g. to emphasize important parts.
 
-To be continued…
+_To be continued…_
