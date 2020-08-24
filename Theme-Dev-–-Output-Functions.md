@@ -1,6 +1,6 @@
 # Output functions #
 
-Can be called from template.php
+Usually called from template.php
 
 ### GetAdminLink() ###
 Outputs Powered By Link, Login/Logout link, Powered By Link and the messages container.
@@ -31,9 +31,49 @@ Example: `gpOutput::GetGadget('Search');`
 
 
 ### Get() ###
-Common output function...
+A common, multi-purpose output function
+
+Example: `gpOutput::Get();`
+This will output an 'empty' area. Use Layout Editor to insert arbitrary areas such as Extra Content, Menus or Gadgets here.
+
+#### Menus ####
 
 Example: `gpOutput::Get('Menu');`
+Outputs the main menu but only its 1st level.
+
+Example: `gpOutput::Get('TopTwoMenu');`
+Outputs a 2-level main menu.
+
+Example: `gpOutput::Get('FullMenu');`
+Outputs a main menu with all existing sublevels.
+
+Example: `gpOutput::Get('ExpandMenu');`
+Description pending.
+
+Example: `gpOutput::Get('ExpandLastMenu');`
+Description pending.
+
+Example: `gpOutput::Get('SubMenu');`
+Description pending.
+
+Example: `gpOutput::Get('BottomTwoMenu');`
+Description pending.
+
+Example: `gpOutput::Get('MiddleSubMenu');`
+Description pending.
+
+Example: `gpOutput::Get('BottomSubMenu');`
+Description pending.
+
+Example: `gpOutput::Get('Breadcrumbs');`
+Description pending.
+
+Example: `gpOutput::Get('CustomMenu', 1, 4, 1, 1, 'm1');`
+Description pending.
+
+#### Extra Content ####
+Example: `gpOutput::Get('Extra', 'Side_Menu');`
+Outputs the 'Side Menu' extra content.
 
 …
 
