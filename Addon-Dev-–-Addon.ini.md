@@ -2,6 +2,7 @@
 
 Addon.ini contains a few but essential information Typesetter needs to know. 
 
+##### ADDON.INI PART 1 #####
 ```ini
 Addon_Name = 'My First Plugin'
 ;Addon_Unique_ID = 999
