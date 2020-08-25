@@ -34,10 +34,16 @@
 			<td>Defaults to 'TypesetterCMS.com'</td>
 		</tr>
 		<tr>
+			<td><em>create_css_sourcemaps</em></td>
+			<td>boolean</td>
+			<td>/gpconfig.php</td>
+			<td><em>true</em> to create Scss and LESS source maps. Defaults to <em>undefined</em></td>
+		</tr>
+		<tr>
 			<td><em>debug_path</td>
 			<td>string</td>
 			<td>/include/common.php</td>
-			<td>Used for remote (JS) debugging.</td>
+			<td>Used for remote JavaScript debugging</td>
 		</tr>
 		<tr>
 			<td><em>gpdebug</em></td>
@@ -84,7 +90,7 @@
 		<tr>
 			<td><em>gp_cookie_cmd</em></td>
 			<td>&nbsp;</td>
-			<td>/include/common.php<br>,
+			<td>/include/common.php,<br>
 			/include/image.php</td>
 			<td><em>true</em> required for receiving arguments from JavaScript without using variables in the $_GET request.</td>
 		</tr>
@@ -184,6 +190,18 @@
 			/install/update.php,<br>
 			/include/image.php</td>
 			<td>If not defined <em>true</em> most CMS scripts will instantly exit</td>
+		</tr>
+		<tr>
+			<td><em>load_css_in_body</em></td>
+			<td>boolean</td>
+			<td>/gpconfig.php</td>
+			<td>If defined <em>true</em>, css stylesheets will only be loaded at the end of the &lt;body&gt; tag. Defaults to <em>undefined</td>
+		</tr>
+		<tr>
+			<td><em>notify_deprecated</em></td>
+			<td>boolean</td>
+			<td>/gpconfig.php</td>
+			<td>Show notifications of deprecated addons. Defaults to <em>true</em></td>
 		</tr>
 		<tr>
 			<td><em>service_provider_id</em></td>
