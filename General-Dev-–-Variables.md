@@ -1,4 +1,4 @@
-### Use `global $variable_mame;` in your functions to access them. ###
+### Use `global $variable_name;` in your functions to access them. ###
 
 <h3>Common Variables</h3>
 
