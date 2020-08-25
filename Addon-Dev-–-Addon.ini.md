@@ -30,10 +30,11 @@ About = 'My first Typesetter Plugin.'
 
 ### min_gpeasy_version ###
 
-This defines from which Typesetter version the plugin can run and prevents installation on older unsupported versione. The term 'gpeasy' derives from Typesetter's former name 'gpEasy'. While support for older typesetter versions is generally appreciated, it requires some developer experience and testing to ensure compatibility. If in doubt, use your current typesetter version number.
+**REQUIRED** This defines from which Typesetter version the plugin can run and prevents installation on older unsupported versione. The term 'gpeasy' derives from Typesetter's former name 'gpEasy'. While support for older typesetter versions is generally appreciated, it requires some developer experience and testing to ensure compatibility. If in doubt, use your current typesetter version number.
 
 ### About ###
 
-Describe the purpose of the plugin and everything you want potential users to know before installing it. The info text is displayed before the installation and later on the dashboard. You can use HTML markup, to highlight important parts. Avoid line breaks.
+**OPTIONAL** Describe the purpose of the plugin and everything you want potential users to know before installing it. The info text is displayed before the installation and later on the dashboard. You can use HTML markup, to highlight important parts. Avoid line breaks.  
+  
 
 **Continue reading [Addon Dev – Plugin Pages](https://github.com/Typesetter/Typesetter/wiki/Addon-Dev-%E2%80%93-Plugin-Pages)**
