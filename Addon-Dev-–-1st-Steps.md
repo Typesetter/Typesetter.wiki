@@ -12,6 +12,6 @@ But for our firstling, we start from scratch:
 
 ## Create a plugin directory ##
 
-To get started, we first need to create a new plugin directory – let's use it‌ `/‌addons/‌MyFirstPlugin`.
+To get started, we first need to create a new plugin directory – let's use `/‌addons/‌MyFirstPlugin`.
 
 **Proceed to [Addon Dev – Addon.ini](https://github.com/Typesetter/Typesetter/wiki/Addon-Dev-%E2%80%93-Addon.ini)**
