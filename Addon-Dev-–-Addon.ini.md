@@ -1,6 +1,6 @@
 ## The mandatory Addon.ini ##
 
-Addon.ini contains a few but essential information that Typesetter needs to know. Create it in your plugin directory.
+Addon.ini contains essential information that Typesetter needs to know. Create it in your plugin directory.
 
 ##### Content of Addon.ini, Part 1 #####
 ```ini
