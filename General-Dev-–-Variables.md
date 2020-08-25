@@ -156,7 +156,7 @@ Use `global $variableName;` in your functions to access them.
 		<tr>
 			<td><em>$page</em></td>
 			<td>object</td>
-			<td>See [The $page object](https://github.com/Typesetter/Typesetter/wiki/General-Dev-%E2%80%93-The-$page-object)</td>
+			<td>See <a href="https://github.com/Typesetter/Typesetter/wiki/General-Dev-–-The-$page-object">The $page object</a></td>
 		</tr>
 		<tr>
 			<td><em>$wbMessageBuffer</em></td>
