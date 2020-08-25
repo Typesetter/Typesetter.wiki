@@ -156,12 +156,12 @@ Use `global $variableName;` in your functions to access them.
 		<tr>
 			<td><em>$page</em></td>
 			<td>object</td>
-			<td>See The $page Object</td>
+			<td>See [The $page object](https://github.com/Typesetter/Typesetter/wiki/General-Dev-%E2%80%93-The-$page-object)</td>
 		</tr>
 		<tr>
 			<td><em>$wbMessageBuffer</em></td>
 			<td>array</td>
-			<td>Array of messages to be shown in the yellow slide-down bar.</td>
+			<td>Array of messages to be shown in the yellow slide-down message bar.</td>
 		</tr>
 	</tbody>
 </table>
