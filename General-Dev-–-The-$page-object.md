@@ -1,7 +1,7 @@
 ### Use `global $page;` in your functions to access it. ###
 
-The $page object contains (almost) all information and properties of the currently rendered page.
-You may read or modify them via using the $page->property syntax:
+The $page object contains (almost) all data of the currently rendered page.
+You may read or modify them using the $page->_property_ syntax.
 
 <table class="table table-bordered table-striped" style="max-width:150%">
 	<thead>
