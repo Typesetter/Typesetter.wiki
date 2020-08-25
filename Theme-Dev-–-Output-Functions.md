@@ -8,7 +8,7 @@ gpOutput::GetHead();
 
 
 ### GetAdminLink() ###
-Outputs Powered By Link, Login/Logout link, Powered By Link and the messages container.  
+Outputs Login/Logout link, Powered By Link and the messages container.  
 Optional parameter: `boolean`, `false` will suppress the output of messages. Use `echo GetMessages();` elsewhere in such cases! Defaults to `true`.   
 Example: `gpOutput::GetAdminLink();`
 
