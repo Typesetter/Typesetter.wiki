@@ -30,7 +30,7 @@ About = 'My first Typesetter Plugin.'
 
 ### min_gpeasy_version ###
 
-**REQUIRED** This defines from which Typesetter version the plugin can run and prevents installation on older unsupported versione. The term 'gpeasy' derives from Typesetter's former name 'gpEasy'. While support for older typesetter versions is generally appreciated, it requires some developer experience and testing to ensure compatibility. If in doubt, use your current typesetter version number.
+**REQUIRED** This defines from which Typesetter version the plugin can run and prevents installation on older unsupported Typsesetter installations. The term 'gpeasy' derives from Typesetter's former name 'gpEasy'. While support for older typesetter versions is generally appreciated, it requires some developer experience and testing to ensure compatibility. If in doubt, use your current typesetter version number.
 
 ### About ###
 
