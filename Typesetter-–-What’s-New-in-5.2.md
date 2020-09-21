@@ -94,7 +94,7 @@ We moved from Bootswatch to an almost unaltered Bootstrap 4 implementation. So t
 
 
 ## Bug Fixes ##
-* Section Clipboaard now also works with nested content structures of any depht.
+* Section Clipboard now also works with nested content structures of any depht.
 * Forgotten password: New password sent via e-mail now also works with 'password_hash' algorithm. 
 * Change password: Now also works with 'password_hash' algorithm. 
 * Fix page corruption with too many sections: With lots of sections, posting discrete values came to its limits (depending on server config) and saving a page failed. We now post all in a single JSON value, which is safe.
