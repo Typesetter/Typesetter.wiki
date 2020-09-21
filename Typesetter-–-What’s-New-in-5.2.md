@@ -4,7 +4,7 @@
 
 ## New Default Theme ##
 
-We moved from Bootswatch to an almost unaltered Bootstrap 4 implementation. So the new default theme is 'Bootstrap 4' with the 'footer' layout. This theme ist the first one to uilize the new Customizer feature, which you will find in the Layout Editor. Customizer lets you make a lot of changes in the design – like setting your brand logo, fonts, colors and menu styles – without knowing CSS/Scss or touching template.php. Customizer and the CSS Editor work together and you can still use most of Bootstrap's Scss variables and add your own rulesets.
+We moved from Bootswatch to an almost unaltered Bootstrap 4 implementation. So the new default theme is 'Bootstrap 4' with the 'footer' layout. This theme ist the first one to utilize the new 'Customizer' feature, which you will find in the Layout Editor. Customizer lets you make a lot of changes in the design – like setting your brand logo, fonts, colors and menu styles – without knowing CSS/Scss or touching template.php. Customizer and the CSS Editor work together and you can still use most of Bootstrap's Scss variables and add your own rulesets.
 
 ## Thirdparty Components and Libraries ##
 
