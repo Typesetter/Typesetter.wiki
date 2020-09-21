@@ -44,9 +44,11 @@ We moved from Bootswatch to an almost unaltered Bootstrap 4 implementation. So t
 * The 'Plugins &raquo; Available' list (merely for developer installations) will now be sorted alphanmerical.
 * Manage sections: Admin actions in (now called) 'Sections' editor mode will be saved immediately. Internal data changes like wrapper collapse state and changes to color and text labels will not cause a new working draft of the page anyomre.
 * Manage sections: [Ctrl] + click bypasses the 'Are you sure you want to … ?' dialog and immediately removes sections.
-* Layout Editor now handles themes with vh units and flexbox on the html and body elements.
+* New Sections: with several plugins installed, the new sections list may grow huge. Once more than 8 section types are available, Typesetter will split them into accordion items ('Default' and 'Plugins'). Future plugins can define their own accordion items.
+* Layout Editor can now handle themes that use vh units and flexbox on the html and body elements.
+* If a theme supports the new 'Customizer', it will show up in the Code Editor area as a first tab. Customizer makes basic design changes much easier than using the CSS/Scss editor.
 * Hide the Admin UI: All administration user interface elements, such as the admin menu, the top bar, open messages, modal boxes, the editor area and all editing overlays will be hidden automatically as soon as the viewport width falls below a certain threshold (992px by default). This enables a better assessment of the page as it is shown to normal visitors, especially on mobile devices. Additionally the admin ui can always be hidden / shown by clicking the new icon in the top-left corner of the viewport, or by pressing the keyboard shortcut [Ctrl] + [H]. The auto-hide threshold as well as the keyboard shortcut can be customized via Configuration -> Settings -> Hide Admin UI.
-* Messages: the yellow message bar is now responsive which means that it remains visible and closable in narrow viewports. If you are logged in, it can even be resized so that e.g. longer debug messages can be displayed better.
+* Messages: the yellow message bar is now responsive which means that it remains visible and closable in narrow viewports. If you are logged in, it can even be resized so that e.g. longer debug messages can be displayed better. There is also a 'copy to clipboard' icon, which comes in handy for longer error/debug messages and support.
 
 
 ## Supported Languages ##
@@ -68,6 +70,8 @@ We moved from Bootswatch to an almost unaltered Bootstrap 4 implementation. So t
 * Supported PHP versions: Typesetter dropped support for PHP 5.3 to 5.5 and added support for PHP up to version 7.4.
 * CSS helper classes: In addition to body.gpAdmin we now have html.gpEditing (when editor is open) html.isPrivate (on private pages) and html.gpAdmin (for consistency).
 * Popper.js, the JS positioning library behind Bootstrap tooltips is now also available outside of Bootstrap themes as loadable component. 
+* We added 'bootstrap-colorpicker' as loadable component. Despite its name it doesn't actually depend on Bootstrap (deps have been removed). 'bootstrap-colorpicker' can add a small color picker to any input field.
+* We added 'jquery-touch' as loadable component. This rather small library can handle most commoly used touch/tab, swipe and pinch gestures.
 \gp\tool::LoadComponents('popper'); Popper.js will be loaded by default when you are logged in. 
 * LoadComponents: \gp\tool::LoadComponents() is now more robust and also accepts CSV strings with spaces and arrays.
 * Error management: Catching and reporting of fatal errors was improved for better debugging and stability.
