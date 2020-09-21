@@ -71,9 +71,9 @@ We moved from Bootswatch to an almost unaltered Bootstrap 4 implementation. So t
 * CSS helper classes: In addition to body.gpAdmin we now have html.gpEditing (when editor is open) html.isPrivate (on private pages) and html.gpAdmin (for consistency).
 * Popper.js, the JS positioning library behind Bootstrap tooltips is now also available outside of Bootstrap themes as loadable component. 
 * We added 'bootstrap-colorpicker' as loadable component. Despite its name it doesn't actually depend on Bootstrap (deps have been removed). 'bootstrap-colorpicker' can add a small color picker to any input field.
-* We added 'jquery-touch' as loadable component. This rather small library can handle most commoly used touch/tab, swipe and pinch gestures.
+* We added 'jquery-touch' as loadable component. This rather small library can handle most commonly used touch/tab, swipe and pinch gestures.
 \gp\tool::LoadComponents('popper'); Popper.js will be loaded by default when you are logged in. 
-* LoadComponents: \gp\tool::LoadComponents() is now more robust and also accepts CSV strings with spaces and arrays.
+* LoadComponents: \gp\tool::LoadComponents() is now more robust and also accepts CSV strings with spaces, and arrays.
 * Error management: Catching and reporting of fatal errors was improved for better debugging and stability.
 * CSS source mapping for LESS and Scss: We added the configuration constant 'create_css_sourcemaps' to gpconfig.php for better CSS debugging during theme (or plugin) development. Note: When set to true, CSS combination is prevented, regardless of whether it is activated via configuration.
 * JavaScript events: Besides 'SectionAdded', 'SectionRemoved' and 'SectionSorted' there is now a 'SectionCopied' JS event. Typesetter now also fires a 'section_options:closed' event (we already had 'section_options:loaded' before). Furthermore, there is now 'editor:loaded' which is triggered everytime a section editor is loaded or re-activated. This event contains additional data of the loaded editor and corresponding section.
