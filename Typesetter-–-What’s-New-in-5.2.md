@@ -2,15 +2,18 @@
 
 **PHP 5.6 - 7.4:** Typesetter 5.2 officially requires at least PHP 5.6 and has been tested up to PHP 7.4. PHP 5.3 to 5.5 are no longer supported.
 
+## New Default Theme ##
+
+We moved from Bootswatch to an almost unaltered Bootstrap 4 implementation. So the new default theme is 'Bootstrap 4' with the 'footer' layout. This theme ist the first one to uilize the new Customizer feature, which you will find in the Layout Editor. Customizer lets you make a lot of changes in the design – like setting your brand logo, fonts, colors and menu styles – without knowing CSS/Scss or touching template.php. Customizer and the CSS Editor work together and you can still use most of Bootstrap's Scss variables and add your own rulesets.
 
 ## Thirdparty Components and Libraries ##
 
-* Bootstrap 4: Typesetter now adds support for Bootstrap 4.4.1 and ships the 'Bootswatch 4 Scss' theme. There is also a new Bootstrap 4 preset loadable for 'Available Classes'. But no worries, Bootstrap 3 and all its Bootswatch themes are still there.
+* Bootstrap 4: Typesetter now adds support for Bootstrap 4.4.1 and ships the new 'Bootswatch 4 Scss' theme set. There is also a new Bootstrap 4 preset loadable for 'Available Classes'. But no worries, Bootstrap 3 and all its Bootswatch themes are still there.
 * elFinder 2.1.50: Our file manager was updated to the most recent version and comes with a fresh new look and some interesting new features. E.g. see [here](https://www.typesettercms.com/Blog/elFinder_2.1.50_in_Upcoming_Release)
 * CK Editor 4.13: We now use the most recent version from the CK Editor 4 branch.
 * jQuery 2.2.4: We would have even chosen jQuery 3, but Bootstrap 3 doesn't play along.
 * Less.php 1.8.1: With the newest version of our LESS CSS compiler we gain some performance boost and support for less 2.5.3
-* ScssPhp 1.0.5: Version 1.0.5 comes with better support for recent development of the the Scss language.
+* ScssPhp 1.2.1: Version 1.2.1 comes with better support for recent development of the the Scss language.
 * Colorbox 1.6.4: Merely an update to the latest version but we also added a modern Colorbox style called 'Minimalistic'
 * PHPmailer 5.2.27: Fixes a security issue.
 * reCaptcha 1.2.4: Fixes verification error / 'invalid JSON' issue.
